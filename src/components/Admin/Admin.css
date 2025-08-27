@@ -1,0 +1,52 @@
+.top-menu .btn {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.top-menu .btn:hover {
+  background-color: #f5f5f5;
+}
+
+.top-menu .btn-primary {
+  background-color: #a3a8ff;
+  border: none;
+  color: #fff;
+}
+
+.top-menu .btn-primary:hover {
+  background-color: #8b90ff;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.table th {
+  background-color: #f0f0f0;
+}
+
+input, textarea, select {
+  border-radius: 8px !important;
+}
+
+.btn-success {
+  background-color: #4caf50;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #45a049;
+}
+
+.btn-danger {
+  border: none;
+  background-color: #e53935;
+}
+
+.btn-danger:hover {
+  background-color: #d32f2f;
+}
